@@ -1,0 +1,295 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: hsl(0 0% 100%);
+  --foreground: hsl(210 25% 7.8431%);
+  --card: hsl(180 6.6667% 97.0588%);
+  --card-foreground: hsl(210 25% 7.8431%);
+  --popover: hsl(0 0% 100%);
+  --popover-foreground: hsl(210 25% 7.8431%);
+  --primary: hsl(203.8863 88.2845% 53.1373%);
+  --primary-foreground: hsl(0 0% 100%);
+  --secondary: hsl(210 25% 7.8431%);
+  --secondary-foreground: hsl(0 0% 100%);
+  --muted: hsl(240 1.9608% 90%);
+  --muted-foreground: hsl(210 25% 7.8431%);
+  --accent: hsl(211.5789 51.3514% 92.7451%);
+  --accent-foreground: hsl(203.8863 88.2845% 53.1373%);
+  --destructive: hsl(356.3033 90.5579% 54.3137%);
+  --destructive-foreground: hsl(0 0% 100%);
+  --border: hsl(201.4286 30.4348% 90.9804%);
+  --input: hsl(200 23.0769% 97.4510%);
+  --ring: hsl(202.8169 89.1213% 53.1373%);
+  --chart-1: hsl(203.8863 88.2845% 53.1373%);
+  --chart-2: hsl(159.7826 100% 36.0784%);
+  --chart-3: hsl(42.0290 92.8251% 56.2745%);
+  --chart-4: hsl(147.1429 78.5047% 41.9608%);
+  --chart-5: hsl(341.4894 75.2000% 50.9804%);
+  --sidebar: hsl(180 6.6667% 97.0588%);
+  --sidebar-foreground: hsl(210 25% 7.8431%);
+  --sidebar-primary: hsl(203.8863 88.2845% 53.1373%);
+  --sidebar-primary-foreground: hsl(0 0% 100%);
+  --sidebar-accent: hsl(211.5789 51.3514% 92.7451%);
+  --sidebar-accent-foreground: hsl(203.8863 88.2845% 53.1373%);
+  --sidebar-border: hsl(205.0000 25.0000% 90.5882%);
+  --sidebar-ring: hsl(202.8169 89.1213% 53.1373%);
+  --font-sans: Inter, system-ui, sans-serif;
+  --font-serif: Georgia, serif;
+  --font-mono: 'JetBrains Mono', monospace;
+  --radius: 1.3rem;
+  --shadow-2xs: 0px 2px 0px 0px hsl(202.8169 89.1213% 53.1373% / 0.00);
+  --shadow-xs: 0px 2px 0px 0px hsl(202.8169 89.1213% 53.1373% / 0.00);
+  --shadow-sm: 0px 2px 0px 0px hsl(202.8169 89.1213% 53.1373% / 0.00), 0px 1px 2px -1px hsl(202.8169 89.1213% 53.1373% / 0.00);
+  --shadow: 0px 2px 0px 0px hsl(202.8169 89.1213% 53.1373% / 0.00), 0px 1px 2px -1px hsl(202.8169 89.1213% 53.1373% / 0.00);
+  --shadow-md: 0px 2px 0px 0px hsl(202.8169 89.1213% 53.1373% / 0.00), 0px 2px 4px -1px hsl(202.8169 89.1213% 53.1373% / 0.00);
+  --shadow-lg: 0px 2px 0px 0px hsl(202.8169 89.1213% 53.1373% / 0.00), 0px 4px 6px -1px hsl(202.8169 89.1213% 53.1373% / 0.00);
+  --shadow-xl: 0px 2px 0px 0px hsl(202.8169 89.1213% 53.1373% / 0.00), 0px 8px 10px -1px hsl(202.8169 89.1213% 53.1373% / 0.00);
+  --shadow-2xl: 0px 2px 0px 0px hsl(202.8169 89.1213% 53.1373% / 0.00);
+  --tracking-normal: 0em;
+  --spacing: 0.25rem;
+
+  /* Rocket-specific design tokens */
+  --dark-bg: hsl(226 34% 9%);
+  --dark-panel: hsl(226 20% 12%);
+  --dark-border: hsl(226 15% 17%);
+  --code-bg: hsl(226 30% 6%);
+  --accent-blue: hsl(215 100% 60%);
+  --accent-green: hsl(158 100% 38%);
+  --accent-amber: hsl(36 100% 50%);
+  --accent-red: hsl(0 100% 63%);
+}
+
+.dark {
+  --background: hsl(226 34% 9%);
+  --foreground: hsl(200 6.6667% 91.1765%);
+  --card: hsl(226 20% 12%);
+  --card-foreground: hsl(0 0% 85.0980%);
+  --popover: hsl(226 34% 9%);
+  --popover-foreground: hsl(200 6.6667% 91.1765%);
+  --primary: hsl(215 100% 60%);
+  --primary-foreground: hsl(0 0% 100%);
+  --secondary: hsl(195.0000 15.3846% 94.9020%);
+  --secondary-foreground: hsl(210 25% 7.8431%);
+  --muted: hsl(226 15% 17%);
+  --muted-foreground: hsl(210 3.3898% 46.2745%);
+  --accent: hsl(226 15% 17%);
+  --accent-foreground: hsl(215 100% 60%);
+  --destructive: hsl(0 100% 63%);
+  --destructive-foreground: hsl(0 0% 100%);
+  --border: hsl(226 15% 17%);
+  --input: hsl(226 30% 6%);
+  --ring: hsl(215 100% 60%);
+  --chart-1: hsl(215 100% 60%);
+  --chart-2: hsl(158 100% 38%);
+  --chart-3: hsl(36 100% 50%);
+  --chart-4: hsl(147.1429 78.5047% 41.9608%);
+  --chart-5: hsl(341.4894 75.2000% 50.9804%);
+  --sidebar: hsl(226 20% 12%);
+  --sidebar-foreground: hsl(0 0% 85.0980%);
+  --sidebar-primary: hsl(215 100% 60%);
+  --sidebar-primary-foreground: hsl(0 0% 100%);
+  --sidebar-accent: hsl(226 15% 17%);
+  --sidebar-accent-foreground: hsl(215 100% 60%);
+  --sidebar-border: hsl(226 15% 17%);
+  --sidebar-ring: hsl(215 100% 60%);
+  --font-sans: Inter, system-ui, sans-serif;
+  --font-serif: Georgia, serif;
+  --font-mono: 'JetBrains Mono', monospace;
+  --radius: 1.3rem;
+  --shadow-2xs: 0px 2px 0px 0px hsl(215 100% 60% / 0.00);
+  --shadow-xs: 0px 2px 0px 0px hsl(215 100% 60% / 0.00);
+  --shadow-sm: 0px 2px 0px 0px hsl(215 100% 60% / 0.00), 0px 1px 2px -1px hsl(215 100% 60% / 0.00);
+  --shadow: 0px 2px 0px 0px hsl(215 100% 60% / 0.00), 0px 1px 2px -1px hsl(215 100% 60% / 0.00);
+  --shadow-md: 0px 2px 0px 0px hsl(215 100% 60% / 0.00), 0px 2px 4px -1px hsl(215 100% 60% / 0.00);
+  --shadow-lg: 0px 2px 0px 0px hsl(215 100% 60% / 0.00), 0px 4px 6px -1px hsl(215 100% 60% / 0.00);
+  --shadow-xl: 0px 2px 0px 0px hsl(215 100% 60% / 0.00), 0px 8px 10px -1px hsl(215 100% 60% / 0.00);
+  --shadow-2xl: 0px 2px 0px 0px hsl(215 100% 60% / 0.00);
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply font-sans antialiased bg-dark-bg text-white;
+  }
+
+  html.dark body {
+    @apply bg-dark-bg text-white;
+  }
+}
+
+@layer utilities {
+  .bg-dark-bg { background-color: var(--dark-bg); }
+  .bg-dark-panel { background-color: var(--dark-panel); }
+  .bg-dark-border { background-color: var(--dark-border); }
+  .bg-code-bg { background-color: var(--code-bg); }
+  .bg-accent-blue { background-color: var(--accent-blue); }
+  .bg-accent-green { background-color: var(--accent-green); }
+  .bg-accent-amber { background-color: var(--accent-amber); }
+  .bg-accent-red { background-color: var(--accent-red); }
+  
+  .text-accent-blue { color: var(--accent-blue); }
+  .text-accent-green { color: var(--accent-green); }
+  .text-accent-amber { color: var(--accent-amber); }
+  .text-accent-red { color: var(--accent-red); }
+  
+  .border-dark-border { border-color: var(--dark-border); }
+  
+  .font-mono { font-family: var(--font-mono); }
+}
+
+/* Monaco Editor overrides */
+.monaco-editor {
+  background-color: var(--code-bg) !important;
+}
+
+.monaco-editor .margin {
+  background-color: var(--code-bg) !important;
+}
+
+/* Syntax highlighting colors for the preview */
+.syntax-keyword { color: hsl(300 70% 70%); }
+.syntax-string { color: hsl(120 70% 70%); }
+.syntax-number { color: hsl(30 70% 70%); }
+.syntax-comment { color: hsl(0 0% 50%); }
+.syntax-function { color: hsl(60 70% 70%); }
+.syntax-variable { color: hsl(200 70% 70%); }
+.syntax-type { color: hsl(180 70% 70%); }
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--dark-panel);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--dark-border);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: hsl(226 15% 25%);
+}
+
+/* Animation for typing indicator */
+.typing-indicator {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.typing-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background-color: var(--accent-blue);
+  animation: typing 1.5s infinite;
+}
+
+.typing-dot:nth-child(2) {
+  animation-delay: 0.2s;
+}
+
+.typing-dot:nth-child(3) {
+  animation-delay: 0.4s;
+}
+
+@keyframes typing {
+  0%, 60%, 100% {
+    opacity: 0.3;
+    transform: scale(0.8);
+  }
+  30% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* Code block styling */
+.code-block {
+  background-color: var(--code-bg);
+  border: 1px solid var(--dark-border);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.code-block-header {
+  background-color: var(--dark-panel);
+  border-bottom: 1px solid var(--dark-border);
+  padding: 8px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 12px;
+  color: hsl(0 0% 70%);
+}
+
+.code-block-content {
+  padding: 16px;
+  overflow-x: auto;
+  font-family: var(--font-mono);
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+/* Live preview iframe styling */
+.live-preview-frame {
+  border: none;
+  width: 100%;
+  height: 100%;
+  background: white;
+}
+
+/* Message status indicators */
+.message-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 10px;
+  opacity: 0.7;
+}
+
+.message-status.sending { color: var(--accent-amber); }
+.message-status.sent { color: var(--accent-green); }
+.message-status.error { color: var(--accent-red); }
+
+/* Project file tree styling */
+.file-tree-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 4px 8px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.file-tree-item:hover {
+  background-color: var(--dark-border);
+}
+
+.file-tree-item.active {
+  background-color: hsl(215 100% 60% / 0.1);
+  border: 1px solid hsl(215 100% 60% / 0.2);
+}
+
+.file-tree-item.folder {
+  font-weight: 500;
+}
+
+.file-icon {
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
+}
